@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Showcase Box</title>
+
+<style>
+    .product-box {
+        width: 500px;
+        height: 600px;
+        margin: 20px auto;
+        padding: 20px;
+
+        /* REMOVED BORDER */
+        border: none;
+
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+
+        position: relative;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Product Image */
+    .product-box img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    /* Heart Icon */
+    .wishlist {
+        position: absolute;
+        top: 25px;
+        right: 25px;
+        font-size: 28px;
+        cursor: pointer;
+        color: #aaa;
+    }
+
+    h3 {
+        font-size: 20px;
+        margin-top: 15px;
+        margin-bottom: 8px;
+    }
+
+    p {
+        margin: 0;
+        color: #555;
+        margin-bottom: 10px;
+    }
+
+    .rating-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 10px 0;
+        font-size: 15px;
+    }
+
+    .rating {
+        background: #3bb33b;
+        color: white;
+        padding: 3px 8px;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+    /* SMALLER ASSURED LOGO */
+    .assured {
+        height: 16px;
+        width: 55px;
+        object-fit: contain;
+    }
+
+    .price-row {
+        margin: 8px 0;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .old-price {
+        text-decoration: line-through;
+        color: grey;
+        margin-left: 10px;
+        font-size: 16px;
+        font-weight: normal;
+    }
+
+    .discount {
+        margin-left: 10px;
+        color: green;
+        font-size: 17px;
+    }
+
+    .offer {
+        font-size: 17px;
+        margin-top: 10px;
+        color: green;
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+
+<div class="product-box">
+
+    <!-- Heart Icon -->
+    <div class="wishlist">♡</div>
+
+    <!-- Product Image -->
+    <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/w/x/h/-original-imahfa7xspmxemvj.jpeg" alt="Samsung Watch">
+
+    <!-- Product Name -->
+    <h3>SAMSUNG Galaxy Watch6 LTE</h3>
+
+    <!-- Description -->
+    <p>Graphite Strap, 44mm</p>
+
+    <!-- Rating + Reviews + Assured -->
+    <div class="rating-row">
+        <span class="rating">4.3 ★</span>
+        <span>(973)</span>
+
+        <!-- Smaller Logo -->
+        <img class="assured" src="https://static-assets-web.flixcart.com/www/linchpin/fk-cp-zion/img/fa_62673a.png">
+    </div>
+
+    <!-- Price Row -->
+    <div class="price-row">
+        ₹18,999 
+        <span class="old-price">₹41,999</span>
+        <span class="discount">54% off</span>
+    </div>
+
+    <!-- Bank Offer -->
+    <div class="offer">Bank Offer</div>
+
+</div>
+
+</body>
+</html>
